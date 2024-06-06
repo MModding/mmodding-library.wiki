@@ -1,9 +1,8 @@
 MModding-Library is a custom library mainly used in the MModdingTeam's mods. Only available for Quilt.
 
 ## License
-<p align="center">
-<img src="https://img.shields.io/github/license/MModding/mmodding-library?style=for-the-badge" alt="MModding-Library License">
-</p>
+Code: PolyForm Shield 1.0.0
+Assets: All Rights Reserved
 
 ## Documentation
 
