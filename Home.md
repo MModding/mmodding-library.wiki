@@ -7,7 +7,7 @@ MModding-Library is a custom library mainly used in the MModdingTeam's mods. Onl
 
 ## Documentation
 
-MModding-Library provides detailed documentation in the form of a [Wiki](https://mmodding.gitbook.io/mmodding-library/). MModding-Library is only available for Quilt 1.18.2.
+MModding-Library provides detailed documentation in the form of a [Wiki](https://mmodding.com/documentation/library). MModding-Library is only available for Quilt 1.18.2.
 
 ## Contributing
 
